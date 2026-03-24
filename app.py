@@ -9,6 +9,8 @@ from flask_session import Session
 from dotenv import load_dotenv
 from utils import load_text, load_pdf, chunk_text, get_relevant_chunks, ask_nvidia
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 app = Flask(__name__)
