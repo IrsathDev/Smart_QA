@@ -18,6 +18,8 @@ from agent import run_agent
 from database import init_db, save_message, load_messages, load_history_for_llm
 from schemas import RAGResponse, UploadResponse
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 # ── LANGSMITH TRACING SETUP ───────────────────────────────────────────────────

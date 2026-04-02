@@ -6,3 +6,4 @@ flask_session/
 
 # Uploaded files
 data/
+node_modules
